@@ -1,0 +1,16 @@
+{
+  "servers": [
+    {
+      "name": "Java SMP",
+      "type": "java",
+      "ip": "play.example.com",
+      "port": 25565
+    },
+    {
+      "name": "Bedrock Realm",
+      "type": "bedrock",
+      "ip": "bedrock.example.com",
+      "port": 19132
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "mc-discord-system",
+  "version": "1.0.0",
+  "dependencies": {
+    "mineflayer": "^4.20.1",
+    "bedrock-protocol": "^3.33.0"
+  }
+}
